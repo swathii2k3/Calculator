@@ -1,0 +1,64 @@
+body{
+    background-color: lightblue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+.calculator{
+    width: 300px;
+    height: 500px;
+    padding: 20px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+    background-color: black;
+}
+.calculator:hover{
+    box-shadow: 0 0 20px rgba(9, 71, 116, 0.8);
+}
+#result{
+    width: 93%;
+    height: 50px;
+    font-size: 24px;
+    margin-bottom: 10px;
+    text-align: right;
+    padding: 10px;
+    border: none;
+    color: white;
+    border-radius: 5px;
+}
+button{
+    width: 22%;
+    height: 50px;
+    margin: 1%;
+    font-size: 18px;
+    border: none;
+    border-radius: 5px;
+    background-color: #333;
+    color: white;
+    cursor: pointer;
+}
+button:hover{
+    background-color: #555;
+}
+.buttons{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+.buttons trigonometric-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+.trigonometric-buttons button {
+    width: 30%;
+    margin: 1%;
+}
+.trigonometric-buttons button:hover {
+    background-color: #777;
+}
+.trigonometric-buttons {
+    margin-top: 10px;
+}
